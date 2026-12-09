@@ -2,7 +2,7 @@
 
 # Getting started
 
-Install the Pebble agent, sign in to the console and confirm the first device reports in.
+Install the Pebble agent, sign in to the console and confirm the  (Single App check.)first device reports in.
 
 :::note
 This is placeholder text for the docs portal sandbox. It describes no real product.
